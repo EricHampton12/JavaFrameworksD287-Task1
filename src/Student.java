@@ -17,6 +17,30 @@ public class Student {
         this.age = age;
         this.grades = grades;
     }
+
+    public String getStudentId() {
+        return studentId;
+    }
+
+    public String getFirstName(){
+        return firstName;
+    }
+
+    public String getLastName(){
+        return lastName;
+    }
+
+    public String getEmail(){
+        return email;
+    }
+
+    public int getAge(){
+        return age;
+    }
+
+    public int[] getGrades(){
+        return grades;
+    }
 }
 
 
