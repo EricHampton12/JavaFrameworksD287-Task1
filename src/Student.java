@@ -65,6 +65,16 @@ public class Student {
     public void setGrades(int[] grades){
         this.grades = grades;
     }
+
+    public void print() {
+        System.out.println(getStudentId() + "\t" +
+                "First Name: " + getFirstName() + "\t" +
+                "Last Name: " + getLastName() + "\t" +
+                "Email: " + getEmail() + "\t" +
+                "Age: " + getAge() + "\t" +
+                "Grades: " + Arrays.toString(getGrades())
+                );
+      }
 }
 
 
