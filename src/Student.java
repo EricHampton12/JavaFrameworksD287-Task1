@@ -1,5 +1,5 @@
 import java.util.Arrays;
-
+// B1 and BC-2 Requirement
 public class Student {
 
     private String studentId;
@@ -17,7 +17,7 @@ public class Student {
         this.age = age;
         this.grades = grades;
     }
-
+    // B2-A Requirement (Getters)
     public String getStudentId() {
         return studentId;
     }
@@ -40,6 +40,30 @@ public class Student {
 
     public int[] getGrades(){
         return grades;
+    }
+    // Setters
+    public void setStudentId(String studentId) {
+        this.studentId = studentId;
+    }
+
+    public void setFirstName(String firstName){
+        this.firstName = firstName;
+    }
+
+    public void setLastName(String lastName){
+        this.lastName = lastName;
+    }
+
+    public void setEmail(String email){
+        this.email = email;
+    }
+
+    public void setAge(int age){
+        this.age = age;
+    }
+
+    public void setGrades(int[] grades){
+        this.grades = grades;
     }
 }
 
