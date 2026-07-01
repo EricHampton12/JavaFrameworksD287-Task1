@@ -11,13 +11,19 @@ public class Student_Roster{
         classRosterArrayList.add(newStudent);
     }
 
-    public void remove(String studentId){
-        for (int i = 0; i < classRosterArrayList.size(); i++){
+    public void remove(String studentId) {
+        for (int i = 0; i < classRosterArrayList.size(); i++) {
             if (classRosterArrayList.get(i).getStudentId().equals(studentId)) {
                 classRosterArrayList.remove(i);
                 return;
             }
         }
         System.out.println("Student with ID " + studentId + " was not found.");
+    }
+
+    public void print_all() {
+        for (int i = 0; i < classRosterArrayList.size(); i++) {
+            classRosterArrayList.get(i).print();
+        }
     }
 }
