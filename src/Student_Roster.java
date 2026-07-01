@@ -26,4 +26,22 @@ public class Student_Roster{
             classRosterArrayList.get(i).print();
         }
     }
+
+    public void print_average_grade(String studentId) {
+        for (int i = 0; i < classRosterArrayList.size(); i++) {
+            Student student = classRosterArrayList.get(i);
+            if (student.getStudentId().equals(studentId)) {
+                int[] grades = student.getGrades();
+                int sum = 0;
+                for (int grade : grades) {
+                    sum += grade;
+                }
+
+                double average = (double) sum / grades.length;
+                System.out.println("Student " + studentId + " average grade: " + average);
+                return;
+            }
+        }
+        System.out.println("Student with ID " + studentId + " was not found.");
+    }
 }
