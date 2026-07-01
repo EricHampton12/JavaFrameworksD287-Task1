@@ -44,4 +44,18 @@ public class Student_Roster{
         }
         System.out.println("Student with ID " + studentId + " was not found.");
     }
+
+    public void print_invalid_emails() {
+        for (int i = 0; i < classRosterArrayList.size(); i++) {
+            Student student = classRosterArrayList.get(i);
+            String email = student.getEmail();
+            boolean hasAtSign = email.contains("@");
+            boolean hasPeriod = email.contains(".");
+            boolean hasSpace = email.contains(" ");
+
+            if (!hasAtSign || !hasPeriod || hasSpace) {
+                System.out.println("Invalid email: " + email);
+            }
+        }
+    }
 }
