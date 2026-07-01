@@ -38,7 +38,7 @@ public class Student_Roster{
                 }
 
                 double average = (double) sum / grades.length;
-                System.out.println("Student " + studentId + " average grade: " + average);
+                System.out.println("Student " + studentId + " average grade: " + String.format("%.2f", average)); // I wanted to add this format call here to make the average grades look a little cleaner.
                 return;
             }
         }
