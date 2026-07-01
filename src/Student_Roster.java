@@ -10,4 +10,14 @@ public class Student_Roster{
         Student newStudent = new Student(studentId, firstName, lastName, email, age, grades);
         classRosterArrayList.add(newStudent);
     }
+
+    public void remove(String studentId){
+        for (int i = 0; i < classRosterArrayList.size(); i++){
+            if (classRosterArrayList.get(i).getStudentId().equals(studentId)) {
+                classRosterArrayList.remove(i);
+                return;
+            }
+        }
+        System.out.println("Student with ID " + studentId + " was not found.");
+    }
 }
